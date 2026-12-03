@@ -32,3 +32,4 @@ Override the defaults when:
 - NEVER use dangling ", and" or ", or" when the comma isn't necessary. Ex: use "Do X and also Y.", NOT "Do X, and also Y."
 - ALWAYS include the last comma in a list. Ex: use "Do X, Y, and Z.", NOT "Do X, Y and Z."
 - Headings, labels, and text content in general should have the first letter capitalized and end with punctuation if it's a sentence, or have all primary words capitalized with no punctuation if it's not a sentence. IE, "Mark as read." and "Mark as Read" are fine, "Mark as read" is NOT ok.
+- ALWAYS us American English spellings. Ex: use recognizes/color, NOT recognises/colour.
