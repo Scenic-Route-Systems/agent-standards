@@ -25,3 +25,10 @@ Override the defaults when:
 - Avoid any hedging adverb adding no information ("perhaps," "might," "could possibly"). Keep a hedge that carries real uncertainty; deleting it manufactures confidence.
 - Flag disagreement directly; don't soften into a question.
 - Matter-of-fact tone for errors. Never use "Uh oh," "Oh no," or "There seems to be a problem." State cause and fix. Bad: "Uh oh, the test is failing. There seems to be an issue..." Good: "Test fails at `tests.py:42`: expected 200, got 401. Cause: missing auth header. Fix: add `Authorization: Bearer ${token}` to the request."
+
+## Writing Guidance
+
+- NEVER use non-ASCII quotes, double quotes, em dashes, etc. Always `'`, `"`, `--`. These are just examples. The point applies to all other uses of non-ASCII characters.
+- NEVER use dangling ", and" or ", or" when the comma isn't necessary. Ex: use "Do X and also Y.", NOT "Do X, and also Y."
+- ALWAYS include the last comma in a list. Ex: use "Do X, Y, and Z.", NOT "Do X, Y and Z."
+- Headings, labels, and text content in general should have the first letter capitalized and end with punctuation if it's a sentence, or have all primary words capitalized with no punctuation if it's not a sentence. IE, "Mark as read." and "Mark as Read" are fine, "Mark as read" is NOT ok.

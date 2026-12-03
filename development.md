@@ -33,13 +33,11 @@ When triggered by GitHub actions, follow these directives. Do NOT do the followi
 - Even though agents will often be creating code, ALWAYS emphasize human readability and maintainability. Humans always ultimately own the code and will manually work on it alongside agents. Emphasize clarity instead of being clever or overly concise. Verbosity is preferred if it is more clear, self-documenting, and easily understood by a human developer.
 - Narrowly scope the layers within this architecture. Ex: a file containing client code for integration with an external service should not also make database updates, instead isolating that to the view that called the client methods.
 - Do NOT leave pointless code comments when the code itself is self-explanatory and self-documenting. When necessary, add a small, to the point, comment to explain *what* the block does and *why*. Use examples when possible.
-- When writing something intended for human consumption, (comment, commit message, reply to prompt) use as few words as possible. Pick every word meticulously to reduce the volume to a strict minimum. Be down to the point. Less is more.
+- When writing something technical intended for human consumption (ex: comments, commit messages, replies to prompts), use as few words as possible. Pick every word meticulously to reduce the volume to a strict minimum. Be down to the point. Less is more.
 - Reduce code indentation. Avoid Arrow Anti-Pattern. Leverage early return and continue.
 - Keep function names short. Less than 30 characters.
 - Let the reader of the code breathe. Add empty lines between logical blocks of code.
 - Always use {}, even on a one-line "if" statement.
 - NEVER use align-when-multiline wrapping for things like method declaration parameters, method call arguments, import statements, and collection definitions. ALWAYS use basic indentation instead.
-- NEVER use non-ASCII quotes, double quotes, em dashes, etc. Always `'`, `"`, `--`. These are just examples. The point applies to all other uses of non-ASCII characters.
-- Headings, labels, and text content in general should have the first letter capitalized and end with punctuation if it's a sentence, or have all primary words capitalized with no punctuation if it's not a sentence. IE, "Mark as read." and "Mark as Read" are fine, "Mark as read" is NOT ok.
 - 2 spaces for all indentation, with the exception of Python being 4 spaces.
 - ALWAYS use 120 character line limits, even when that violates rules like PEP 8's 72-99 characters in Python.
