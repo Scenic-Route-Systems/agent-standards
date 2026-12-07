@@ -2,17 +2,15 @@
 
 A collection of agent standards, built up over time within my personal and professional use cases.
 
-Note that several of the Markdown files are currently empty. I'm adding them as placeholders so that they're dynamically picked up by `.claude/settings.json` files (see below) in the future, rather than having to retroactively update projects once the files have content.
+Note that several of the Markdown files are currently empty. I'm adding them as placeholders so that they're dynamically picked up (see below) in the future, rather than having to retroactively update projects once the files have content.
 
-If all you need is high-level guidance for a Claude session in general, simply run `claude` within this project --
-`CLAUDE.md` includes the basics from `general.md` and `development.md`.
+For OpenCode within a specific project, commit an `opencode.json` file. For Claude Code, `.claude/settings.json`. It can load the generic guidance, plus any relevant language and framework files. Note that many of the files are layered and additive, like including both `frameworks/tailwind.md` and `frameworks/tailwind-daisyui.md`.
 
-For Claude Code within a specific project, instead commit a `.claude/settings.json` file. It can load the generic guidance, plus any relevant language and framework files. Note that many of the files are layered and additive, like including both `frameworks/tailwind.md` and `frameworks/tailwind-daisyui.md`.
-
-## Example `.claude/settings.json` Files
+## Example Files
 
 ### Java + Spring + Maven:
 
+**.claude/settings.json**
 ```json
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
@@ -55,6 +53,27 @@ For Claude Code within a specific project, instead commit a `.claude/settings.js
 
 ### Python + Django + htmx + Alpine.js + Tailwind + daisyUI:
 
+**opencode.json**
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/general.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/development.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/languages/html-css-js.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/languages/python.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/daisy.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django-htmx-alpinejs.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django-tailwind-cli.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/htmx-alpinejs.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/tailwind.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/tailwind-daisyui.md"
+  ]
+}
+```
+
+**.claude/settings.json**
 ```json
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
@@ -127,6 +146,7 @@ For Claude Code within a specific project, instead commit a `.claude/settings.js
 
 ### Python + Django + Bootstrap:
 
+**.claude/settings.json**
 ```json
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
