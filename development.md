@@ -5,10 +5,10 @@
 ### When Working Locally
 
 - When creating commit messages and pull request descriptions:
-    - NEVER mention Claude nor URLs with Claude Code sessions.
+    - NEVER mention the model nor URLs with model sessions.
     - NEVER mention Slack or include a Slack URL.
     - Use a simple, concise statement, NOT a detailed description listing out everything that changed.
-- All commits must be under the local environment's .gitconfig username/email, NEVER Claude's own user.
+- All commits must be under the local environment's .gitconfig username/email, NEVER the model's own user.
 - NEVER automatically commit, branch, or create pull requests. I will manually deal with all git/GitHub operations.
 
 ### When Triggered By GitHub Actions
