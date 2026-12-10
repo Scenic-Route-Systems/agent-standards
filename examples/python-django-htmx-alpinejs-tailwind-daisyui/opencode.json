@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/general.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/development.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/languages/html-css-js.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/languages/python.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/daisy.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django-htmx-alpinejs.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django-tailwind-cli.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/htmx-alpinejs.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/tailwind.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/tailwind-daisyui.md"
+  ]
+}

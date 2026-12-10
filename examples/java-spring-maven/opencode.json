@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/general.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/development.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/languages/java.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/maven.md",
+    "https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/spring.md"
+  ]
+}

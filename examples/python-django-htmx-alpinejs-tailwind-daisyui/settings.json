@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/general.md || echo 'WARNING: shared standard general.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/development.md || echo 'WARNING: shared standard development.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/languages/html-css-js.md || echo 'WARNING: shared standard languages/html-css-js.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/languages/python.md || echo 'WARNING: shared standard languages/python.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/daisy.md || echo 'WARNING: shared standard frameworks/daisy.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django.md || echo 'WARNING: shared standard frameworks/django.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django-htmx-alpinejs.md || echo 'WARNING: shared standard frameworks/django-htmx-alpinejs.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/django-tailwind-cli.md || echo 'WARNING: shared standard frameworks/django-tailwind-cli.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/htmx-alpinejs.md || echo 'WARNING: shared standard frameworks/htmx-alpinejs.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/tailwind.md || echo 'WARNING: shared standard frameworks/tailwind.md could not be fetched. Tell the user before starting work.'"
+          },
+          {
+            "type": "command",
+            "timeout": 15,
+            "command": "curl -fsSL --max-time 10 https://raw.githubusercontent.com/Scenic-Route-Systems/agent-standards/main/frameworks/tailwind-daisyui.md || echo 'WARNING: shared standard frameworks/tailwind-daisyui.md could not be fetched. Tell the user before starting work.'"
+          }
+        ]
+      }
+    ]
+  }
+}
