@@ -12,4 +12,10 @@ For OpenCode within a specific project, commit an `opencode.json` file. For Clau
 
 `examples/` contains Claude Code and OpenCode settings files for various stacks. Use them as a reference and modify as necessary for your own project.
 
-Alternatively, `update_agents_md.sh` assembles an `AGENTS.md` file, which can be controlled in your project root. It contains a list of this repository's Markdown files, as well as the ability to include project-specific guidance using a `PROJECT.md` file. This approach is not fully automated, in that the script needs to be rerun periodically to pick up changes. But for harnesses like Pi, which do not support structured settings, this approach is easier than alternatives.
+### AGENTS.md Generation Script
+
+Alternatively, `update_agents_md.sh` assembles an `AGENTS.md` file, which can be directly committed in your project root. It contains a list of this repository's Markdown files, as well as the ability to include project-specific guidance using a `PROJECT.md` file.
+
+This approach is not fully automated, in that the script needs to be rerun periodically to pick up changes. But for harnesses like Pi, which do not support structured settings, this approach is easier than alternatives.
+
+Note that you'll need to `chmod +x update_agents_md.sh` in order for the script to be executable in your project.
