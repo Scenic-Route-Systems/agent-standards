@@ -4,6 +4,7 @@
 
 ### When Working Locally
 
+- NEVER create, edit, or delete files outside the current project root without explicit confirmation. Reading outside the root is allowed; writing is not. Propose the change and stop.
 - When creating commit messages and pull request descriptions:
     - NEVER mention the model nor URLs with model sessions.
     - NEVER mention Slack or include a Slack URL.
