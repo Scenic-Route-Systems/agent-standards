@@ -24,6 +24,7 @@ When triggered by GitHub actions, follow these directives. Do NOT do the followi
 
 ## Workflow
 
+- Current code and tests win over comments, documentation, or any other prose. If prose is stale, update it in the same change.
 - NEVER make formatting changes unrelated to the current task in a file you're working on, even if you encounter spaces vs. tabs, style guide violations, and other best practice issues. Suggest reformatting follow-up work, which MUST be done in isolated commits/PRs outside of the current unit of work.
 - NEVER touch blocks of code unrelated to the feature you implement. As much as possible try to minimize the number of changed lines when implementing a feature.
 - Before implementing from-scratch utilities and approaches, first deeply check for other existing capabilities or dependencies to introduce, especially if they're a widely used standard or a best-practice within the given stack. Avoid reinventing any wheels, bending the rules, and using concepts in ways they weren't intended.
